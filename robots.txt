@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lifestyle-loot-links.vercel.app/sitemap.xml
